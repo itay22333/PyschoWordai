@@ -20,3 +20,9 @@ PsychoWord AI היא אפליקציית Android ב־Java ללימוד אוצר �
 4. במסך הבית אפשר להפעיל את משימת הלימוד מיד לצורך הדגמה באמולטור, באמצעות `adb shell cmd jobscheduler run -f com.example.pyschowordai 61`. אחרי שהמשימה מסתיימת, חוזרים למסך הבית ורואים את ההמלצה. Android מחליטה מתי להריץ את המשימה בשימוש רגיל לפי תנאי המכשיר.
 5. בכרטיסייה או בקרב לוחצים על **השמעת המילה**. במסך הבית אפשר להפעיל את התזכורת היומית ולאפשר הצגת התראות.
 
+
+
+## קישורים לגרסת ההדגמה
+
+- [גרסת האלפא ב־GitHub](https://github.com/itay22333/PyschoWordai/releases/tag/v1.1.0-alpha)
+- [APK להתקנה באנדרואיד](https://github.com/itay22333/PyschoWordai/releases/download/v1.1.0-alpha/PsychoWordAI-1.1-debug.apk)

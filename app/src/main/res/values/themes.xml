@@ -1,9 +1,11 @@
-<resources xmlns:tools="http://schemas.android.com/tools">
-    <!-- Base application theme. -->
-    <style name="Base.Theme.PyschoWordAi" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Customize your light theme here. -->
-        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+<resources>
+    <style name="Theme.PyschoWordAi" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#274dc1</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:statusBarColor">#f2f5ff</item>
+        <item name="android:navigationBarColor">#172751</item>
+        <item name="android:windowBackground">#f2f5ff</item>
+        <item name="android:forceDarkAllowed">false</item>
     </style>
-
-    <style name="Theme.PyschoWordAi" parent="Base.Theme.PyschoWordAi" />
 </resources>
